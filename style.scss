@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Chau+Philomene+One:ital@0;1&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Chau Philomene One", sans-serif;
+}
+
+$primary-color: #B72222;
+$secondary-color: #FD1E1E;
+$tertiary-color: #D7CBCB;
+
+header {
+    background-image: url("./assets/header.png");
+    background-size: cover;
+    height: 80vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 1.5rem 2.0rem;
+    border: $primary-color solid 3px;
+}
+
+.box-nav {
+    display: flex;
+    justify-content: space-between;
+
+    .btn-menu {
+        color: $tertiary-color;
+        font-size: 2rem;
+}
+}
+
+.banner-text {
+color: $tertiary-color;
+height: 70vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+
+h1 {
+    font-size: 7rem;
+}
+
+p {
+    font-size: 2.5rem;
+    color: $secondary-color;
+}
+}
+
+
+.header-menu {
+    width: 25vw;
+    display: flex;
+    justify-content: space-around;
+
+
+    .btn {
+        color: white;
+        text-decoration: none;
+        background-color: $primary-color;
+        padding: 0.6rem 1.2rem;
+    }
+}
+
+.intro-text {
+    background-color: $tertiary-color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    padding: 1.5rem 2.0rem;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #272020;
+    padding: 2px;
+    gap: 15px;
+    
+
+    .card {
+        border: #B72222 solid 20px;
+        background-color: #B72222;
+        color: #D7CBCB;
+        font-size: 15px;
+        margin: 0 20px;
+        margin-top: 20px;
+        flex: 2;
+        align-content: center;
+        
+    }
+
+    .card:hover {
+        transform: scale(1.03);
+    }
+}
+
+img {
+        width: 100%;
+        height: 50vh;
+        object-fit: cover;
+    }
